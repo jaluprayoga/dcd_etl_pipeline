@@ -1,0 +1,12 @@
+# Run Pipeline
+python main.py
+
+# Run Unit Test
+python -m pytest tests/
+
+# Run Unit Test with Coverage
+coverage run -m pytest tests/
+coverage report -m
+
+# Url Google Sheets:
+https://docs.google.com/spreadsheets/d/1UJJgRJcdKu2c9-KHMNgUliixJtpJ2Zhefe5w2oe-lto
